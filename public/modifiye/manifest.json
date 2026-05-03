@@ -1,0 +1,7 @@
+{
+  "images": [
+    { "file": "modifiye1.jpeg", "label": "Varyasyon 1" },
+    { "file": "modifiye2.jpeg", "label": "Varyasyon 2" },
+    { "file": "modifiye3.jpeg", "label": "Varyasyon 3" }
+  ]
+}

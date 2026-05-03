@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Güvenli Ödeme — Perinova</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./checkout-page.css" />
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <button type="button" class="topbar-back" onclick="history.length > 1 ? history.back() : (location.href = '/') ">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M19 12H5M12 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        Alışverişe Dön
+      </button>
+      <div class="topbar-brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="11" width="18" height="11" rx="2" />
+          <path d="M7 11V7a5 5 0110 0v4" />
+        </svg>
+        Güvenli Ödeme
+      </div>
+      <div class="topbar-badges">
+        <span class="topbar-badge">SSL</span>
+        <span class="topbar-badge">3D Secure</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <div class="left-col">
+        <div class="card">
+          <div class="card-header">
+            <div class="section-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="4" width="22" height="16" rx="2" />
+                <path d="M1 10h22" />
+              </svg>
+            </div>
+            <h2 class="section-title">Kredi / Banka Kartı</h2>
+            <div class="card-logos">
+              <span class="card-logo">VISA</span>
+              <span class="card-logo">MC</span>
+              <span class="card-logo">TROY</span>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="card-name">Kart Üzerindeki İsim</label>
+            <input id="card-name" type="text" placeholder="Ad Soyad" />
+          </div>
+          <div class="field">
+            <label class="field-label" for="card-number">Kart Numarası</label>
+            <div class="input-wrap">
+              <svg class="input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <rect x="1" y="4" width="22" height="16" rx="2" />
+                <path d="M1 10h22" />
+              </svg>
+              <input
+                id="card-number"
+                type="text"
+                class="has-left-icon"
+                placeholder="0000  0000  0000  0000"
+                maxlength="22"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label" for="expiry">Son Kullanma Tarihi</label>
+              <input id="expiry" type="text" placeholder="AA / YY" maxlength="7" />
+            </div>
+            <div class="field">
+              <label class="field-label" for="cvv">CVV / CVC</label>
+              <div class="input-wrap">
+                <input id="cvv" type="text" class="has-right-icon" placeholder="000" maxlength="4" />
+                <svg class="input-icon-right" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4M12 8h.01" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" />
+            Kartı güvenli kaydet (şifreli saklama)
+          </label>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="section-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 3h15v13H1z" />
+                <path d="M16 8h4l3 3v5h-7V8z" />
+              </svg>
+            </div>
+            <h2 class="section-title">Kargo Yöntemi</h2>
+          </div>
+          <div class="shipping-grid">
+            <div class="shipping-card" onclick='selectShipping(this, 89, "Hava", "hava")'>
+              <span class="shipping-check">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white">
+                  <path d="M20 6L9 17l-5-5" stroke-width="3" />
+                </svg>
+              </span>
+              <span class="shipping-icon">
+                <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                  <path d="M6 30 L18 18 L30 22 L44 12" stroke="currentColor" stroke-width="2.2" />
+                  <ellipse cx="24" cy="26" rx="17" ry="7" stroke="currentColor" stroke-width="2" fill="none" />
+                </svg>
+              </span>
+              <span class="shipping-label">Hava</span>
+              <span class="shipping-sub">Hava Kargo</span>
+              <span class="shipping-price">₺89</span>
+              <span class="shipping-days">1–2 gün</span>
+            </div>
+            <div class="shipping-card active" onclick='selectShipping(this, 49, "Kara", "kara")'>
+              <span class="shipping-check">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white">
+                  <path d="M20 6L9 17l-5-5" stroke-width="3" />
+                </svg>
+              </span>
+              <span class="shipping-icon">
+                <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                  <rect x="6" y="18" width="28" height="14" rx="3" stroke="currentColor" stroke-width="2" />
+                  <circle cx="14" cy="36" r="4" stroke="currentColor" stroke-width="2" />
+                  <circle cx="34" cy="36" r="4" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <span class="shipping-label">Kara</span>
+              <span class="shipping-sub">Kara Yolu</span>
+              <span class="shipping-price">₺49</span>
+              <span class="shipping-days">3–5 gün</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="section-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0118 0z" />
+              </svg>
+            </div>
+            <h2 class="section-title">Teslimat Adresi</h2>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label">Ad</label>
+              <input type="text" placeholder="Adınız" />
+            </div>
+            <div class="field">
+              <label class="field-label">Soyad</label>
+              <input type="text" placeholder="Soyadınız" />
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label">Adres</label>
+            <input type="text" placeholder="Sokak, bina no, daire" />
+          </div>
+          <div class="row">
+            <div class="field">
+              <label class="field-label">Şehir</label>
+              <input type="text" placeholder="İstanbul" />
+            </div>
+            <div class="field">
+              <label class="field-label">Posta Kodu</label>
+              <input type="text" placeholder="34000" />
+            </div>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" />
+            Fatura adresi farklı
+          </label>
+        </div>
+
+        <div id="btn-breakdown"></div>
+        <button type="button" class="submit-btn" onclick="handleSubmit()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="black">
+            <rect x="3" y="11" width="18" height="11" rx="2" />
+            <path d="M7 11V7a5 5 0110 0v4" stroke-width="2" />
+          </svg>
+          Güvenli Ödeme Yap — <span id="btn-total">₺0</span>
+        </button>
+        <p class="secure-note">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-width="2" />
+          </svg>
+          256-bit SSL şifreleme ile korunmaktadır
+        </p>
+      </div>
+
+      <aside>
+        <div class="summary-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+            <h2 class="summary-title" style="margin-bottom:0">Sipariş Özeti</h2>
+            <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px">
+              <select
+                id="currency-select"
+                onchange="changeCurrency(this.value)"
+                style="background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.15);border-radius:6px;padding:4px 8px;font:inherit;cursor:pointer"
+              >
+                <option value="TRY">TRY (₺)</option>
+              </select>
+              <div id="fx-status" style="font-size:10px;color:#aaa;font-weight:500"></div>
+            </div>
+          </div>
+
+          <div style="margin-bottom:14px">
+            <div class="order-item">
+              <div id="summary-product-ph" class="order-thumb order-placeholder">📦</div>
+              <img
+                id="summary-product-img"
+                alt=""
+                class="order-thumb"
+                style="display:none;object-fit:cover"
+              />
+              <div class="order-info">
+                <div id="summary-product-name" class="order-name">Ürün</div>
+                <div class="order-sub">Kapadokyadan gönderilir</div>
+              </div>
+              <span class="order-price" id="order-line-price">—</span>
+            </div>
+          </div>
+
+          <div class="coupon-row">
+            <input class="coupon-input" type="text" placeholder="İndirim kodu" />
+            <button type="button" class="coupon-btn">Uygula</button>
+          </div>
+          <div class="divider"></div>
+          <div class="summary-lines">
+            <div class="summary-line"><span>Ara Toplam</span><span id="display-subtotal">—</span></div>
+            <div class="summary-line">
+              <span>Kargo (<span id="shipping-name">Kara</span>)</span><span id="display-shipping">—</span>
+            </div>
+            <div class="summary-line"><span>KDV (%18)</span><span id="display-vat">—</span></div>
+            <div class="summary-line"><span>Karbon Maliyeti</span><span id="display-carbon">₺0</span></div>
+          </div>
+          <div class="divider"></div>
+          <div class="total-row">
+            <span class="total-label">Toplam</span>
+            <span class="total-value" id="display-total">—</span>
+          </div>
+
+          <div id="dist-block" class="dist-block" style="display:none">
+            <div class="dist-header">
+              <div class="dist-label"><strong>👤 Alıcı:</strong> <span id="dist-customer">—</span></div>
+              <div class="dist-badge" id="dist-km">— km</div>
+              <div class="dist-label"><strong>🏪 Satıcı:</strong> <span id="dist-seller">—</span></div>
+            </div>
+            <div class="dist-map-wrap"><div id="dist-map"></div></div>
+            <div class="dist-footer">Harita yaklaşık rota için bilgilendirme amaçlıdır</div>
+          </div>
+          <div id="dist-info" class="dist-info"></div>
+
+          <div id="co2-block" class="co2-block">
+            <div class="co2-header">
+              <span aria-hidden="true">🌿</span>
+              <span class="co2-title">Karbon İzi Tahmini</span>
+              <span class="co2-badge" id="co2-total">—</span>
+            </div>
+            <div class="co2-body">
+              <div class="co2-row"><span>Kargo Modu</span><span id="co2-mode">—</span></div>
+              <div class="co2-row">
+                <span>Emisyon Faktörü</span>
+                <span><span id="co2-factor" class="co2-factor-badge">—</span> kg CO₂/ton·km</span>
+              </div>
+              <div class="co2-row"><span>Taşıma Mesafesi</span><span id="co2-dist">—</span></div>
+              <div class="co2-row"><span>Ürün Ağırlığı</span><span id="co2-weight">—</span></div>
+              <div class="co2-row"><span style="font-weight:700">Toplam CO₂</span><span id="co2-result" style="font-weight:800">—</span></div>
+              <div id="co2-cost-block" style="display:none;margin-top:8px;padding-top:8px">
+                <div class="co2-row" style="align-items:center">
+                  <span style="font-size:11px;color:rgba(255,255,255,.5)">Piyasa (≈50 €/ton CO₂)</span>
+                  <select
+                    id="co2-currency-select"
+                    onchange="changeCO2Currency(this.value)"
+                    style="background:rgba(0,0,0,.2);color:#34d399;border:1px solid rgba(52,211,153,.3);border-radius:4px;padding:2px 6px;font-size:10px;cursor:pointer"
+                  >
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="TRY">TRY</option>
+                  </select>
+                </div>
+                <div class="co2-row"><span>TRY</span><span id="co2-cost-try-value">—</span></div>
+                <div class="co2-row"><span id="co2-cost-label">—</span><span id="co2-cost-value">—</span></div>
+              </div>
+            </div>
+            <button type="button" class="co2-toggle" onclick="toggleCO2Method(this)">Hesaplama yöntemi →</button>
+            <div class="co2-method" id="co2-method">
+              <div class="co2-formula">CO₂ (kg) = Mesafe × Ağırlık (ton) × Faktör</div>
+              <table style="margin-top:8px;width:100%;border-collapse:collapse">
+                <thead>
+                  <tr>
+                    <th>Mod</th>
+                    <th style="text-align:right">Faktör</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Hava Kargo</td>
+                    <td style="text-align:right">0.500</td>
+                  </tr>
+                  <tr>
+                    <td>Kara</td>
+                    <td style="text-align:right">0.100</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="payment-icons">
+            <span class="payment-icon">VISA</span>
+            <span class="payment-icon">Mastercard</span>
+            <span class="payment-icon">TROY</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <script src="./checkout-page.js"></script>
+  </body>
+</html>

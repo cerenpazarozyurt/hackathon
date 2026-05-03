@@ -1,0 +1,202 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+
+.wrap{padding:8px 0 20px;display:flex;flex-direction:column;gap:20px;}
+
+/* ── ÜST: İki versiyon yan yana ── */
+.versions{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.ver{border-radius:14px;overflow:hidden;}
+.ver-dark{background:#0e0905;}
+.ver-light{background:#f5ede0;}
+.ver-inner{
+  height:280px;display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:18px;padding:32px;
+}
+.ver-label{
+  font-size:9px;letter-spacing:2.5px;text-transform:uppercase;
+  font-family:'Jost',sans-serif;font-weight:300;padding:4px 12px;
+  border-radius:10px;
+}
+.ver-dark .ver-label{color:rgba(196,129,58,0.6);border:1px solid rgba(196,129,58,0.2);}
+.ver-light .ver-label{color:#8b5520;border:1px solid rgba(139,85,32,0.25);}
+
+/* ── WORDMARK ── */
+.wordmark{display:flex;flex-direction:column;align-items:center;gap:4px;}
+.wm-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;font-weight:400;letter-spacing:3px;text-transform:uppercase;
+}
+.ver-dark .wm-name{color:#f2e0c8;}
+.ver-light .wm-name{color:#2d1506;}
+.wm-sub{
+  font-family:'Jost',sans-serif;font-size:8px;font-weight:300;
+  letter-spacing:4px;text-transform:uppercase;
+}
+.ver-dark .wm-sub{color:#c4813a;}
+.ver-light .wm-sub{color:#8b5520;}
+.wm-line{width:100%;height:1px;margin:2px 0;}
+.ver-dark .wm-line{background:linear-gradient(to right,transparent,#c4813a,transparent);}
+.ver-light .wm-line{background:linear-gradient(to right,transparent,#8b5520,transparent);}
+
+/* ── İSİM ÖNERİLERİ ── */
+.names-section{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.name-card{
+  border-radius:12px;
+  border:1px solid var(--color-border-tertiary);
+  background:var(--color-background-primary);
+  padding:16px 18px;cursor:pointer;
+  transition:border-color 0.2s,transform 0.15s;
+}
+.name-card:hover{border-color:rgba(196,129,58,0.5);transform:translateY(-2px);}
+.name-card.picked{border-color:#c4813a;}
+.nc-tag{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#c4813a;font-family:'Jost',sans-serif;font-weight:300;margin-bottom:8px;}
+.nc-name{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;color:var(--color-text-primary);margin-bottom:6px;line-height:1.2;}
+.nc-name em{font-style:italic;color:#c4813a;}
+.nc-desc{font-size:11px;color:var(--color-text-tertiary);font-family:'Jost',sans-serif;font-weight:300;line-height:1.55;}
+.nc-btn{
+  display:block;width:100%;padding:8px;margin-top:12px;
+  border:none;border-top:1px solid var(--color-border-tertiary);
+  background:transparent;color:#c4813a;
+  font-size:10px;font-family:'Jost',sans-serif;letter-spacing:0.5px;cursor:pointer;
+}
+.nc-btn:hover{background:rgba(196,129,58,0.05);}
+</style>
+
+<div class="wrap">
+
+  <!-- VERSİYONLAR -->
+  <div class="versions">
+
+    <!-- KOYU -->
+    <div class="ver ver-dark">
+      <div class="ver-inner">
+        <span class="ver-label">Koyu versiyon</span>
+        <svg width="110" height="130" viewBox="0 0 110 130">
+          <g transform="translate(55,60)">
+            <!-- Yaprak dış hat -->
+            <path d="M0 -54 C10 -42 32 -30 32 -10 C32 12 18 26 0 30 C-18 26 -32 12 -32 -10 C-32 -30 -10 -42 0 -54 Z" fill="#c4813a" opacity="0.08"/>
+            <path d="M0 -54 C10 -42 32 -30 32 -10 C32 12 18 26 0 30 C-18 26 -32 12 -32 -10 C-32 -30 -10 -42 0 -54 Z" fill="none" stroke="#c4813a" stroke-width="2"/>
+            <!-- Yaprak damarları -->
+            <line x1="0" y1="-54" x2="0" y2="30" stroke="#c4813a" stroke-width="1.4" opacity="0.6"/>
+            <line x1="0" y1="-32" x2="20" y2="-12" stroke="#c4813a" stroke-width="1" opacity="0.4"/>
+            <line x1="0" y1="-32" x2="-20" y2="-12" stroke="#c4813a" stroke-width="1" opacity="0.4"/>
+            <line x1="0" y1="-10" x2="22" y2="6" stroke="#c4813a" stroke-width="0.9" opacity="0.3"/>
+            <line x1="0" y1="-10" x2="-22" y2="6" stroke="#c4813a" stroke-width="0.9" opacity="0.3"/>
+            <line x1="0" y1="12" x2="16" y2="22" stroke="#c4813a" stroke-width="0.7" opacity="0.25"/>
+            <line x1="0" y1="12" x2="-16" y2="22" stroke="#c4813a" stroke-width="0.7" opacity="0.25"/>
+            <!-- El (avuç içi) -->
+            <path d="M-16 42 C-16 32 -8 28 0 28 C8 28 16 32 16 42 L14 60 Q14 66 8 68 L-8 68 Q-14 66 -14 60 Z" fill="none" stroke="#c4813a" stroke-width="1.8"/>
+            <!-- Parmak çizgileri -->
+            <line x1="-8" y1="28" x2="-8" y2="42" stroke="#c4813a" stroke-width="1.1" opacity="0.45"/>
+            <line x1="0" y1="28" x2="0" y2="42" stroke="#c4813a" stroke-width="1.1" opacity="0.45"/>
+            <line x1="8" y1="28" x2="8" y2="42" stroke="#c4813a" stroke-width="1.1" opacity="0.45"/>
+            <!-- Nokta detaylar -->
+            <circle cx="0" cy="-54" r="4" fill="#c4813a"/>
+            <circle cx="0" cy="68" r="2.5" fill="#c4813a" opacity="0.5"/>
+            <circle cx="-32" cy="-10" r="2" fill="#c4813a" opacity="0.4"/>
+            <circle cx="32" cy="-10" r="2" fill="#c4813a" opacity="0.4"/>
+          </g>
+        </svg>
+        <div class="wordmark">
+          <div class="wm-line" style="width:80px;"></div>
+          <div class="wm-name">Perinova</div>
+          <div class="wm-sub">Türk El Sanatları</div>
+          <div class="wm-line" style="width:80px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AÇIK -->
+    <div class="ver ver-light">
+      <div class="ver-inner">
+        <span class="ver-label">Açık versiyon</span>
+        <svg width="110" height="130" viewBox="0 0 110 130">
+          <g transform="translate(55,60)">
+            <path d="M0 -54 C10 -42 32 -30 32 -10 C32 12 18 26 0 30 C-18 26 -32 12 -32 -10 C-32 -30 -10 -42 0 -54 Z" fill="#8b5520" opacity="0.07"/>
+            <path d="M0 -54 C10 -42 32 -30 32 -10 C32 12 18 26 0 30 C-18 26 -32 12 -32 -10 C-32 -30 -10 -42 0 -54 Z" fill="none" stroke="#6b3d10" stroke-width="2"/>
+            <line x1="0" y1="-54" x2="0" y2="30" stroke="#6b3d10" stroke-width="1.4" opacity="0.55"/>
+            <line x1="0" y1="-32" x2="20" y2="-12" stroke="#6b3d10" stroke-width="1" opacity="0.38"/>
+            <line x1="0" y1="-32" x2="-20" y2="-12" stroke="#6b3d10" stroke-width="1" opacity="0.38"/>
+            <line x1="0" y1="-10" x2="22" y2="6" stroke="#6b3d10" stroke-width="0.9" opacity="0.28"/>
+            <line x1="0" y1="-10" x2="-22" y2="6" stroke="#6b3d10" stroke-width="0.9" opacity="0.28"/>
+            <line x1="0" y1="12" x2="16" y2="22" stroke="#6b3d10" stroke-width="0.7" opacity="0.22"/>
+            <line x1="0" y1="12" x2="-16" y2="22" stroke="#6b3d10" stroke-width="0.7" opacity="0.22"/>
+            <path d="M-16 42 C-16 32 -8 28 0 28 C8 28 16 32 16 42 L14 60 Q14 66 8 68 L-8 68 Q-14 66 -14 60 Z" fill="none" stroke="#6b3d10" stroke-width="1.8"/>
+            <line x1="-8" y1="28" x2="-8" y2="42" stroke="#6b3d10" stroke-width="1.1" opacity="0.4"/>
+            <line x1="0" y1="28" x2="0" y2="42" stroke="#6b3d10" stroke-width="1.1" opacity="0.4"/>
+            <line x1="8" y1="28" x2="8" y2="42" stroke="#6b3d10" stroke-width="1.1" opacity="0.4"/>
+            <circle cx="0" cy="-54" r="4" fill="#6b3d10"/>
+            <circle cx="0" cy="68" r="2.5" fill="#6b3d10" opacity="0.45"/>
+            <circle cx="-32" cy="-10" r="2" fill="#6b3d10" opacity="0.35"/>
+            <circle cx="32" cy="-10" r="2" fill="#6b3d10" opacity="0.35"/>
+          </g>
+        </svg>
+        <div class="wordmark">
+          <div class="wm-line" style="width:80px;"></div>
+          <div class="wm-name">Perinova</div>
+          <div class="wm-sub">Türk El Sanatları</div>
+          <div class="wm-line" style="width:80px;"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- İSİM ÖNERİLERİ -->
+  <div class="names-section">
+
+    <div class="name-card" id="n1">
+      <div class="nc-tag">Kısa · Akılda kalır</div>
+      <div class="nc-name"><em>Perinova</em></div>
+      <div class="nc-desc">"El izi" den geliyor. Hem Türkçe hem evrensel okunuyor. Marka olarak güçlü.</div>
+      <button class="nc-btn" onclick="pick('n1','Perinova')">Bu ismi seç ↗</button>
+    </div>
+
+    <div class="name-card" id="n2">
+      <div class="nc-tag">Derin · Anlamlı</div>
+      <div class="nc-name"><em>Nakış</em></div>
+      <div class="nc-desc">İşleme, iz bırakma — hem somut bir zanaat hem de "el dokunuşu" metaforu.</div>
+      <button class="nc-btn" onclick="pick('n2','Nakış')">Bu ismi seç ↗</button>
+    </div>
+
+    <div class="name-card" id="n3">
+      <div class="nc-tag">Köklü · Güçlü</div>
+      <div class="nc-name"><em>Ocak</em></div>
+      <div class="nc-desc">Fırın, aile yuvası, kök — Türk kültüründe derin anlam taşıyan tek hece.</div>
+      <button class="nc-btn" onclick="pick('n3','Ocak')">Bu ismi seç ↗</button>
+    </div>
+
+    <div class="name-card" id="n4">
+      <div class="nc-tag">Modern · İnce</div>
+      <div class="nc-name"><em>Kıl</em><em style="color:var(--color-text-primary);font-style:normal;">ık</em></div>
+      <div class="nc-desc">"Kılık vermek" — şekillendirmek, dönüştürmek. Zanaat felsefesini özetliyor.</div>
+      <button class="nc-btn" onclick="pick('n4','Kılık')">Bu ismi seç ↗</button>
+    </div>
+
+    <div class="name-card" id="n5">
+      <div class="nc-tag">Edebi · Şiirsel</div>
+      <div class="nc-name"><em>Pişer</em></div>
+      <div class="nc-desc">Fırında pişmek = olgunlaşmak, tamamlanmak. Hem seramik hem Türk atasözü kültürü.</div>
+      <button class="nc-btn" onclick="pick('n5','Pişer')">Bu ismi seç ↗</button>
+    </div>
+
+    <div class="name-card" id="n6">
+      <div class="nc-tag">Uluslararası · Özgün</div>
+      <div class="nc-name"><em>Usta</em><em style="color:var(--color-text-secondary);font-style:normal;font-size:18px;">co</em></div>
+      <div class="nc-desc">Türkçe "usta" kelimesi İtalyanca ile ortaklaşıyor. Global pazarda tanınabilir.</div>
+      <button class="nc-btn" onclick="pick('n6','Ustaco')">Bu ismi seç ↗</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function pick(id,name){
+  document.querySelectorAll('.name-card').forEach(c=>c.classList.remove('picked'));
+  document.getElementById(id).classList.add('picked');
+  sendPrompt('"' + name + '" ismiyle Yaprak & El logosunu tam hero section\'a uygula');
+}
+</script>

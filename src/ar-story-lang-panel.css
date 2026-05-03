@@ -1,0 +1,85 @@
+/* ARViewer üst katman — Canvas dışında, hikaye dili */
+.ar-lang-panel {
+  position: absolute;
+  top: 36px;
+  right: 40px;
+  z-index: 20;
+  pointer-events: auto;
+  text-align: right;
+  font-family: system-ui, 'Segoe UI', sans-serif;
+}
+
+@media (max-width: 620px) {
+  .ar-lang-panel {
+    top: auto;
+    right: 14px;
+    left: 14px;
+    bottom: 100px;
+    text-align: left;
+  }
+
+  .ar-lang-select {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.ar-lang-label {
+  display: block;
+  margin: 0 0 7px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(226, 176, 100, 0.88);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.9);
+}
+
+.ar-lang-select {
+  appearance: none;
+  -webkit-appearance: none;
+  min-width: 208px;
+  max-width: 100%;
+  padding: 11px 40px 11px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(201, 168, 76, 0.45);
+  background-image:
+    linear-gradient(165deg, rgba(40, 32, 24, 0.96), rgba(18, 14, 10, 0.98)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2 4.5 6 8.5 10 4.5' stroke='%23c9a45c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    0 0,
+    right 14px center;
+  background-size: auto, 12px 12px;
+  color: rgba(253, 250, 244, 0.95);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow:
+    0 4px 18px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 250, 240, 0.06);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.ar-lang-select:hover {
+  border-color: rgba(226, 176, 100, 0.65);
+  box-shadow:
+    0 6px 22px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 250, 240, 0.08);
+}
+
+.ar-lang-select:focus {
+  outline: none;
+  border-color: rgba(226, 176, 100, 0.85);
+  box-shadow:
+    0 0 0 3px rgba(201, 168, 76, 0.2),
+    0 6px 22px rgba(0, 0, 0, 0.5);
+}
+
+.ar-lang-select option {
+  background: #1e1710;
+  color: #f5ebd7;
+  padding: 8px;
+}
