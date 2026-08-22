@@ -20,9 +20,7 @@
 
 ## Problem
 
-Bir çömlek ustası dünyanın öbür ucundaki müşterisine nasıl ulaşabilir?
-
-Kapadokya'da 47 yıldır çömlek yapan bir usta var. Almanya'da da onu arayan bir alıcı var. İkisi hiç buluşamıyor.
+Kapadokya'da 47 yıldır çömlek yapan bir usta var. Almanya'da onu arayan bir alıcı da var. İkisi hiç buluşamıyor.
 
 Usta ne İngilizce biliyor, ne platform biliyor, ne dijital kimliği var. Alıcı ise ekranda gördüğü çömleğin evinde nasıl duracağını, o atölyenin gerçekten var olup olmadığını bilemiyor. Satın almadan önce görmek, hissetmek, bağ kurmak istiyor.
 
@@ -112,7 +110,6 @@ Usta sadece fotoğraf ve ses yükler. Platform bunu otomatik olarak şuna dönü
 ### Frontend
 
 ```bash
-cd perinova
 npm install
 npm run dev
 ```
@@ -148,7 +145,7 @@ npm run preview
 # macOS:   brew install ffmpeg
 # Ubuntu:  sudo apt install ffmpeg
 
-cd ai-pipeline
+cd backend-ai
 pip install -r requirements.txt
 
 # Japonca ses için ek paketler
@@ -199,10 +196,12 @@ perinova/
 │   ├── AppRouter.tsx           # Route yönetimi (/, /urun/:id, /ar/:id)
 │   ├── App.tsx                 # Ana vitrin + satıcı stüdyosu
 │   ├── ARViewer.tsx            # 3D sahne + WebXR + Quick Look
-│   ├── ProductDetailRoute.tsx  # Ürün detay sayfası
+│   ├── ProductDetail.tsx       # Ürün detay sayfası
+│   ├── AuthModal.tsx           # Kimlik & kayıt akışı
 │   ├── ShopCurrencyContext.tsx # Çoklu para birimi state
 │   ├── catalog.ts              # Vitrin ürün tanımları
 │   ├── platform.tsx            # iOS / Android tespiti
+│   ├── global.d.ts             # TypeScript tip tanımları
 │   └── utils/
 │       ├── currency.ts         # Kur çevirme fonksiyonları
 │       └── arShareOrigin.ts    # QR URL yönetimi
@@ -210,9 +209,14 @@ perinova/
 │   ├── models/                 # GLB + USDZ dosyaları
 │   ├── videos/                 # Hero videoları
 │   ├── ses/                    # Çok dilli ses dosyaları
-│   └── exchange-rates.txt      # Günlük kur verileri
-└── ai-pipeline/
+│   ├── images/                 # Ürün görselleri
+│   ├── card/                   # Kart görselleri
+│   ├── modifiye/               # Manifest ve özel varlıklar
+│   ├── exchange-rates.txt      # Günlük kur verileri
+│   └── checkout.html           # Ödeme sayfası
+└── backend-ai/
     ├── main.py                 # Pipeline giriş noktası
+    ├── requirements.txt        # Python bağımlılıkları
     └── modules/
         ├── gorsel_analiz.py    # BLIP + OpenCV görsel analiz
         ├── ses_analiz.py       # Whisper + Librosa ses analiz
@@ -220,24 +224,8 @@ perinova/
         ├── ses_klonlama.py     # XTTS v2 ses klonlama
         └── rapor.py            # JSON + TXT rapor üretimi
 ```
-
----
-
-## AR Nasıl Çalışır?
-
-```
-Satıcı QR üretir
-        ↓
-Alıcı telefon kamerasıyla okutur
-        ↓
-Tarayıcıda /ar/:id açılır (uygulama indirme yok)
-        ↓
-Android → WebXR ile zemine yerleştirme
-iPhone  → Apple Quick Look ile masaya yerleştirme
-```
 ---
 
 ## Lisans
 
 Bu proje Kapadokya Hackathon kapsamında geliştirilmiştir.  
-**Perinova** — Her eser bir elin izini taşır.
