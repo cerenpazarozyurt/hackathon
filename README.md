@@ -223,8 +223,6 @@ perinova/
 
 ---
 
----
-
 ## AR Nasıl Çalışır?
 
 ```
