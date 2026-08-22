@@ -1,0 +1,176 @@
+{
+  "pipeline_versiyonu": "2.0",
+  "zaman_damgasi": "2026-05-03T01:08:17.409664",
+  "gorsel_analiz": {
+    "satici_urun_tipi": "Kapadokya çömlek",
+    "blip_aciklama": "a clay vase on a gray background",
+    "blip_motif": "a variety of textures",
+    "renk": {
+      "ana_renk": "turuncu / kızıl kil tonu",
+      "ana_renk_rgb": [
+        188,
+        113,
+        53
+      ],
+      "renk_tonlari": [
+        "turuncu / kızıl kil tonu",
+        "kırmızı / bordo tonu"
+      ],
+      "renkler_rgb": [
+        [
+          188,
+          113,
+          53
+        ],
+        [
+          177,
+          99,
+          45
+        ],
+        [
+          195,
+          126,
+          62
+        ],
+        [
+          162,
+          84,
+          37
+        ],
+        [
+          142,
+          66,
+          29
+        ]
+      ],
+      "renk_oranlari": [
+        0.303,
+        0.222,
+        0.217,
+        0.18,
+        0.078
+      ]
+    },
+    "sekil": {
+      "sekil_tanimi": "oval / yuvarlak gövde, geniş ağızlı",
+      "ebat_yorum": "orta-küçük",
+      "sayisal_ozellikler": {
+        "alan_piksel": 843328.0,
+        "cevre_piksel": 3709.28,
+        "genislik_piksel": 940,
+        "yukseklik_piksel": 1144,
+        "en_boy_orani": 0.82,
+        "dairesellik": 0.77,
+        "doluluk_solidity": 0.96,
+        "hull_bosluk_orani": 0.044,
+        "max_defect_derinlik_px": 92.8,
+        "gorsel_kaplama_orani": 0.134,
+        "kulp_ihtimali": false
+      }
+    },
+    "doku": {
+      "doku_tanimi": "mat / hafif dokulu — ham kil yüzeyi",
+      "sayisal_ozellikler": {
+        "parlaklik": 120.36,
+        "kontrast": 0.02,
+        "homojenlik": 0.99,
+        "enerji": 0.9,
+        "standart_sapma": 16.78,
+        "lbp_std": 4.92
+      }
+    },
+    "desen": {
+      "desen_tipi": "kabartma / oyma desen",
+      "motif_aciklama": "Yüzeyde kabartma, kazıma veya oyma tekniğiyle yapılmış motifler var. (Görsel analiz: a variety of textures)",
+      "sayisal_ozellikler": {
+        "kenar_yogunlugu": 0.1038,
+        "yuksek_frekans_orani": 0.6016,
+        "renk_std": 15.51,
+        "desen_skoru": 0.2634
+      }
+    },
+    "ham_madde": {
+      "gorsel_tahmin": "çamur / seramik / pişmiş toprak",
+      "uyum_notu": "Görsel analiz satıcı bilgisiyle uyumlu."
+    },
+    "kulturel_tema": {
+      "tema_adi": "avanos_comlekcilik",
+      "tema_tanim": "Avanos çömlekçiliği — Kızılırmak kili kullanılan 4000 yıllık gelenek.",
+      "kultur_notu": "Avanos, Kapadokya'nın en önemli çömlekçilik merkezidir."
+    },
+    "fotograf_kalitesi": {
+      "parlaklik": 120.36,
+      "netlik": 61.84,
+      "uyarilar": [
+        "Fotoğraf kalitesi analiz için uygundur."
+      ]
+    },
+    "satici_geri_bildirimi": [
+      "Ürün fotoğrafta küçük kalmış olabilir. Daha yakından çekim önerilir."
+    ]
+  },
+  "ses_analiz": {
+    "akustik": {
+      "ort_pitch_hz": 172.29,
+      "energy": 0.02028,
+      "tempo_bpm": 136.0
+    },
+    "duygu": [
+      "calm",
+      "warm",
+      "professional"
+    ],
+    "transcript_ozet": "Merhaba, bu seramik ürün tamamen el ilişkiliği ile hazırlandı. Kapadokyanın doğal dokusundan ilham alınarak üretildi. Üzerindeki desenler geleneksel motiflerden oluşuyor ve her biri tek tek işlendi. Bu yüzden her ürün birbirinden küçük farklılıklar taşır ve aslında tekildir. Dekoratif olarak kullanı..."
+  },
+  "hikayeler": {
+    "turkish": "Renkli bir güneşin kızıl tonları, ham kil yüzeyin mat dokusunu tamamlar. Avanos'un geleneksel motifleri, bu çömlekte kabartma desenler olarak hayat bulur. Her parça, usta ellerde yüksek sıcaklıkta fırınlanarak şekillendirilir ve el işçiliği ile hazırlandı. Her ürün, gerçek anlamda tekil bir eserdir; her biri küçük farklılıklar taşır. Bu çömlek, hem dekoratif hem de günlük kullanım için uygundur, evinizdeki en özel eşyalar arasında yerini alacaktır.",
+    "japanese": "カッパドキア産の陶器は、自然豊かな土地との調和を感じさせる。焼成粘土で作られたこの壺には、職人の手が宿り、高温での焼きによる特殊な質感がある。紅色と橙色の模様が、楕円形の gövdeに浮かび上がるように描かれている。日常使いにも飾りにも馴染みます。この壺は、小さな違いを持つ一つの芸術作品のように感じられます。",
+    "german": "Dieses Keramikgefäß aus Kızılırmak-Ton besitzt eine ovale Form mit matter, ockerbrauner Oberfläche. Die traditionellen Muster von Avanos werden auf der matt glänzenden Tonoberfläche in einer leuchtenden orangen bis roten Farbe dargestellt. Jedes Stück ist einzigartig und wird durch die Handarbeit bei hoher Temperatur hergestellt, was es zu einem wahren Kunstwerk macht.",
+    "english": "This ceramic vessel, crafted from earthy materials and shaped through a labor-intensive process, features a warm terracotta hue. Originating from the esteemed pottery tradition of Cappadocia, each piece is uniquely textured with raised designs that evoke the region's rich cultural heritage. With its oval body and broad mouth, this small to medium-sized vessel can be used for both decorative and everyday purposes.",
+    "korean": "카파도키아의 점토로 빚은 도자기입니다 주황색과 붉은 색조의 무광 질감을 지니고 있습니다 아바노스의 전통 기법으로 구워져 장식과 일상 모두에 어울립니다"
+  },
+  "ses_dosyalari": {
+    "turkish": "outputs\\turkish.wav",
+    "english": "outputs\\english.wav",
+    "german": "outputs\\german.wav",
+    "japanese": "outputs\\japanese.wav",
+    "korean": "outputs\\korean.wav"
+  },
+  "klonlama_kalite": {
+    "turkish": {
+      "orijinal_pitch_hz": 172.29,
+      "uretilen_pitch_hz": 191.33,
+      "orijinal_energy": 0.02028,
+      "uretilen_energy": 0.13321,
+      "pitch_fark_hz": 19.04
+    },
+    "english": {
+      "orijinal_pitch_hz": 172.29,
+      "uretilen_pitch_hz": 190.82,
+      "orijinal_energy": 0.02028,
+      "uretilen_energy": 0.10783,
+      "pitch_fark_hz": 18.53
+    },
+    "german": {
+      "orijinal_pitch_hz": 172.29,
+      "uretilen_pitch_hz": 182.48,
+      "orijinal_energy": 0.02028,
+      "uretilen_energy": 0.10021,
+      "pitch_fark_hz": 10.19
+    },
+    "japanese": {
+      "orijinal_pitch_hz": 172.29,
+      "uretilen_pitch_hz": 177.73,
+      "orijinal_energy": 0.02028,
+      "uretilen_energy": 0.15363,
+      "pitch_fark_hz": 5.44
+    },
+    "korean": {
+      "orijinal_pitch_hz": 172.29,
+      "uretilen_pitch_hz": 174.9,
+      "orijinal_energy": 0.02028,
+      "uretilen_energy": 0.16367,
+      "pitch_fark_hz": 2.61
+    }
+  }
+}

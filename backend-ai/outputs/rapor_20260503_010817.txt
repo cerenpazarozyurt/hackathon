@@ -1,0 +1,53 @@
+============================================================
+  KAPADOKYA SATIŞ HİKAYELEŞTİRME RAPORU  v3.0
+  03.05.2026 01:08
+============================================================
+
+── GÖRSEL ANALİZ ───────────────────────────────────────
+  Ürün Tipi     : Kapadokya çömlek
+  BLIP          : a clay vase on a gray background
+  Ana Renk      : turuncu / kızıl kil tonu
+  Form          : oval / yuvarlak gövde, geniş ağızlı
+  Doku          : mat / hafif dokulu — ham kil yüzeyi
+  Desen         : kabartma / oyma desen
+  Ham Madde     : çamur / seramik / pişmiş toprak
+  Kültürel Tema : avanos_comlekcilik
+
+── SES ANALİZİ ─────────────────────────────────────────
+  Pitch         : 172.29 Hz
+  Energy        : 0.02028
+  Tempo         : 136.0 BPM
+  Duygu Profili : calm, warm, professional
+
+── TRANSKRİPT ──────────────────────────────────────────
+  Merhaba, bu seramik ürün tamamen el ilişkiliği ile hazırlandı. Kapadokyanın doğal dokusundan ilham alınarak üretildi. Üzerindeki desenler geleneksel motiflerden oluşuyor ve her biri tek tek işlendi. Bu yüzden her ürün birbirinden küçük farklılıklar taşır ve aslında tekildir. Dekoratif olarak kullanılabileceği gibi günlük kullanım için de uygundur. Uzun ömürlü olması için yüksek sıcaklıkta fırınlan...
+
+── HİKAYELEŞTİRME (5 DİL) ─────────────────────────────
+
+  🇹🇷 Türkçe  (452 karakter)
+  --------------------------------------------------
+  Renkli bir güneşin kızıl tonları, ham kil yüzeyin mat dokusunu tamamlar. Avanos'un geleneksel motifleri, bu çömlekte kabartma desenler olarak hayat bulur. Her parça, usta ellerde yüksek sıcaklıkta fırınlanarak şekillendirilir ve el işçiliği ile hazırlandı. Her ürün, gerçek anlamda tekil bir eserdir; her biri küçük farklılıklar taşır. Bu çömlek, hem dekoratif hem de günlük kullanım için uygundur, evinizdeki en özel eşyalar arasında yerini alacaktır.
+
+  🇬🇧 İngilizce  (416 karakter)
+  --------------------------------------------------
+  This ceramic vessel, crafted from earthy materials and shaped through a labor-intensive process, features a warm terracotta hue. Originating from the esteemed pottery tradition of Cappadocia, each piece is uniquely textured with raised designs that evoke the region's rich cultural heritage. With its oval body and broad mouth, this small to medium-sized vessel can be used for both decorative and everyday purposes.
+
+  🇩🇪 Almanca  (371 karakter)
+  --------------------------------------------------
+  Dieses Keramikgefäß aus Kızılırmak-Ton besitzt eine ovale Form mit matter, ockerbrauner Oberfläche. Die traditionellen Muster von Avanos werden auf der matt glänzenden Tonoberfläche in einer leuchtenden orangen bis roten Farbe dargestellt. Jedes Stück ist einzigartig und wird durch die Handarbeit bei hoher Temperatur hergestellt, was es zu einem wahren Kunstwerk macht.
+
+  🇯🇵 Japonca  (155 karakter)
+  --------------------------------------------------
+  カッパドキア産の陶器は、自然豊かな土地との調和を感じさせる。焼成粘土で作られたこの壺には、職人の手が宿り、高温での焼きによる特殊な質感がある。紅色と橙色の模様が、楕円形の gövdeに浮かび上がるように描かれている。日常使いにも飾りにも馴染みます。この壺は、小さな違いを持つ一つの芸術作品のように感じられます。
+
+  🇰🇷 Korece  (83 karakter)
+  --------------------------------------------------
+  카파도키아의 점토로 빚은 도자기입니다 주황색과 붉은 색조의 무광 질감을 지니고 있습니다 아바노스의 전통 기법으로 구워져 장식과 일상 모두에 어울립니다
+
+── ÜRETİLEN SES DOSYALARI ──────────────────────────────
+  ✓ 🇹🇷 Türkçe: outputs\turkish.wav  (pitch fark: 19.04 Hz)
+  ✓ 🇬🇧 İngilizce: outputs\english.wav  (pitch fark: 18.53 Hz)
+  ✓ 🇩🇪 Almanca: outputs\german.wav  (pitch fark: 10.19 Hz)
+  ✓ 🇯🇵 Japonca: outputs\japanese.wav  (pitch fark: 5.44 Hz)
+  ✓ 🇰🇷 Korece: outputs\korean.wav  (pitch fark: 2.61 Hz)
+============================================================
